@@ -31,7 +31,10 @@ export const metadata: Metadata = {
     description: 'Puntales telescópicos certificados, accesorios para cimbra y entrega inmediata en Querétaro.',
   },
   verification: {
-    google: 'VcHiJDttxnnmOnWj3cIRHbGRTyJvEMO2iKMqcroZ_a0',
+    google: [
+      'VcHiJDttxnnmOnWj3cIRHbGRTyJvEMO2iKMqcroZ_a0',
+      'myqCGczfCZokKKlmAGdR-W-GS-4JC8IGNLlng50KB5I',
+    ],
   },
   robots: {
     index: true,
