@@ -12,9 +12,9 @@ const TEL = '+524422517169';
 const TEL_DISPLAY = '442 251 7169';
 
 export const metadata: Metadata = {
-  title: 'Puntales Metálicos para Construcción | Venta y Renta en Querétaro',
+  title: 'Puntales Metálicos para Construcción',
   description:
-    'Puntales telescópicos certificados UNE-EN 1065 para construcción: ligeros, reforzados y extra fuertes. Capacidades de carga verificadas. Asesoría y cotización inmediata en Querétaro.',
+    'Puntales telescópicos UNE-EN 1065 en Querétaro y Bajío: ligeros, reforzados, extra fuertes. Tabla de cargas verificada. Cotización inmediata.',
   alternates: {
     canonical: '/construccion-con-puntales',
   },

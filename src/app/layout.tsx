@@ -9,17 +9,17 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
   title: {
-    default: 'Puntales para Cimbra en Querétaro | Venta, Renta y Entrega – DFAC',
-    template: '%s | DFAC Accesorios para Cimbra',
+    default: 'Puntales en Querétaro | Venta, Renta, Entrega 24h – DFAC',
+    template: '%s | DFAC Puntales QRO',
   },
-  description: 'Puntales telescópicos certificados UNE-EN 1065. Venta, renta y entrega inmediata en Querétaro. Calculadora de carga en línea. Más de 12 años de experiencia.',
+  description: 'Puntales telescópicos certificados UNE-EN 1065 en Querétaro y Bajío: venta, renta y entrega inmediata. Calculadora de carga en línea. +12 años.',
   metadataBase: new URL('https://puntales.mx'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Puntales para Cimbra en Querétaro | DFAC',
-    description: 'Puntales telescópicos certificados, accesorios para cimbra y entrega inmediata en Querétaro. Cotiza ahora.',
+    title: 'Puntales en Querétaro | DFAC',
+    description: 'Puntales certificados UNE-EN 1065 en Querétaro y Bajío. Venta, renta y entrega en obra en 24h.',
     url: 'https://puntales.mx',
     siteName: 'DFAC Accesorios para Cimbra',
     locale: 'es_MX',
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Puntales para Cimbra en Querétaro | DFAC',
-    description: 'Puntales telescópicos certificados, accesorios para cimbra y entrega inmediata en Querétaro.',
+    title: 'Puntales en Querétaro | DFAC',
+    description: 'Puntales certificados en Querétaro. Venta, renta y entrega en obra en 24h.',
   },
   verification: {
     google: [

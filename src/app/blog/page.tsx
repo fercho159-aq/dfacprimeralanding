@@ -6,7 +6,7 @@ import { blogPosts } from '@/lib/blog-data';
 export const metadata: Metadata = {
   title: 'Blog',
   description:
-    'Artículos sobre puntales telescópicos, accesorios para cimbra y construcción en Querétaro. Guías, normas de seguridad y novedades del sector.',
+    'Guías técnicas sobre puntales, cimbra y construcción en Querétaro y Bajío. Normas de seguridad y novedades del sector.',
   alternates: {
     canonical: '/blog',
   },
