@@ -12,6 +12,253 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'cuantos-puntales-por-m2-de-losa-queretaro',
+    title: '¿Cuántos puntales necesito por m² de losa? Guía de cálculo para obras en Querétaro',
+    description: 'Aprende a calcular cuántos puntales necesitas por m² de losa según espesor y altura. Fórmula, tablas y ejemplos para obras en Querétaro, El Marqués, Corregidora y El Bajío.',
+    date: '2026-12-03',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.02 PM.jpeg',
+    imageAlt: 'Puntales metálicos DFAC instalados bajo cimbra de losa en obra de Querétaro',
+    metaTitle: 'Cuántos puntales por m² de losa – Cálculo para Querétaro',
+    metaDescription: 'Fórmula para calcular puntales por m² de losa según espesor y altura. Tablas y ejemplos para obras en Querétaro y El Bajío. Cálculo gratis con DFAC.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> como regla rápida se coloca <strong>1 puntal cada 0.9 a 1.2 m²</strong> en losas residenciales de 10–12 cm. La fórmula exacta es <code>N = (peso total de la losa × factor de seguridad) / carga admisible del puntal</code>, con un <strong>factor de seguridad de 1.5</strong> y tomando la carga admisible a la <em>altura real</em> de trabajo del puntal.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Por qué calcular bien los puntales en tu obra de Querétaro?</h2>
+      <p class="mb-4">
+        En El Bajío conviven dos tipos de obra muy distintos: la vivienda y los desarrollos residenciales de Querétaro capital, Corregidora y Juriquilla, y las naves industriales de El Marqués, Colón y los parques industriales de la región. Una losa de casa de 10 cm y una losa industrial de 20 cm no se apuntalan igual. Calcular de menos pone en riesgo la losa; calcular de más encarece la obra con equipo que no aporta seguridad.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Fórmula paso a paso</h2>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li>Calcula el <strong>peso propio de la losa por m²</strong>: espesor (m) × 2,400 kg/m³ de concreto armado.</li>
+        <li>Suma la <strong>carga viva de obra</strong>: 150 kg/m² (personal, carretillas, cimbra y concreto fresco en descarga).</li>
+        <li>Multiplica por el <strong>área de la losa</strong> en m².</li>
+        <li>Aplica un <strong>factor de seguridad de 1.5</strong>.</li>
+        <li>Divide entre la <strong>carga admisible del puntal a la altura real</strong> de tu entrepiso.</li>
+        <li>Ajusta el resultado a una <strong>malla regular</strong> para facilitar el montaje.</li>
+      </ol>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Carga por m² según espesor de losa</h2>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Espesor</th>
+              <th class="p-3 text-left">Peso propio</th>
+              <th class="p-3 text-left">+ Carga viva</th>
+              <th class="p-3 text-left">× F.S. 1.5</th>
+              <th class="p-3 text-left">Obra típica en El Bajío</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">10 cm</td><td class="p-3">240 kg/m²</td><td class="p-3">390 kg/m²</td><td class="p-3">585 kg/m²</td><td class="p-3">Vivienda, ampliaciones</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">12 cm</td><td class="p-3">288 kg/m²</td><td class="p-3">438 kg/m²</td><td class="p-3">657 kg/m²</td><td class="p-3">Residencial medio</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">15 cm</td><td class="p-3">360 kg/m²</td><td class="p-3">510 kg/m²</td><td class="p-3">765 kg/m²</td><td class="p-3">Comercial, edificios de 3–5 niveles</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">20 cm</td><td class="p-3">480 kg/m²</td><td class="p-3">630 kg/m²</td><td class="p-3">945 kg/m²</td><td class="p-3">Naves industriales, estacionamientos</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Modelos DFAC disponibles en Querétaro</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Puntal 1.80 – 3.00 m:</strong> hasta 2,639 kg a altura mínima. El más usado en losas de vivienda.</li>
+        <li><strong>Puntal 2.20 – 4.00 m:</strong> hasta 2,313 kg a altura mínima. Entrepisos altos y locales comerciales.</li>
+        <li><strong>Puntal B40 de placa 2.31 – 4.00 m:</strong> hasta 3,059 kg a altura mínima. Cargas pesadas.</li>
+        <li><strong>Puntal B50 2.80 – 5.00 m:</strong> hasta 2,518 kg a altura mínima. Naves y obras de gran altura.</li>
+      </ul>
+      <p class="mb-4">
+        Importante: la capacidad del puntal <strong>disminuye conforme se extiende</strong>, por pandeo. Para el cálculo usa siempre la carga a la altura real de trabajo que indica la ficha técnica del modelo, nunca la carga a altura mínima.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Reglas rápidas para campo</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Losa de 10 cm:</strong> 1 puntal cada 1.20 m² aprox.</li>
+        <li><strong>Losa de 12 cm:</strong> 1 puntal cada 1.00 m² aprox.</li>
+        <li><strong>Losa de 15 cm:</strong> 1 puntal cada 0.80 m² aprox.</li>
+        <li><strong>Losa de 20 cm o más:</strong> 1 puntal cada 0.60 m² aprox.</li>
+        <li><strong>Voladizos y bordes:</strong> densifica en los últimos 1.20 m del volado.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Errores comunes</h2>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li>Usar la carga máxima del catálogo en lugar de la carga a la altura real.</li>
+        <li>Olvidar la carga viva de obra (personal, equipo y concreto fresco).</li>
+        <li>No considerar el reapuntalamiento de niveles inferiores.</li>
+        <li>Distribuir los puntales de forma irregular, lo que concentra cargas.</li>
+        <li>Apoyar sobre suelo blando sin durmientes o base firme, algo frecuente en terrenos recién nivelados de nuevos fraccionamientos.</li>
+      </ol>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cálculo sin costo para tu obra en El Bajío</h2>
+      <p class="mb-4">
+        Envíanos por WhatsApp las medidas de la losa, el espesor y la altura de entrepiso y nuestro equipo en Querétaro te indica la cantidad y el modelo recomendado, junto con tu cotización. Entregamos desde nuestra bodega en Prolongación Bernardo Quintana, Santiago de Querétaro, a la zona metropolitana, El Marqués, Corregidora, San Juan del Río y el resto de El Bajío.
+      </p>
+    `,
+  },
+  {
+    slug: 'puntales-para-construccion-en-celaya',
+    title: 'Puntales para Construcción en Celaya, Guanajuato: Venta y Entrega desde Querétaro',
+    description: 'Puntales metálicos telescópicos para obras en Celaya, Guanajuato. Modelos certificados UNE-EN 1065, asesoría técnica y entrega desde nuestra bodega en Querétaro.',
+    date: '2026-11-26',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.03 PM.jpeg',
+    imageAlt: 'Puntales telescópicos DFAC listos para envío a obras en Celaya, Guanajuato',
+    metaTitle: 'Puntales para Construcción en Celaya, Gto. – DFAC',
+    metaDescription: 'Venta de puntales telescópicos para obras en Celaya, Guanajuato. Certificados UNE-EN 1065, asesoría y entrega desde Querétaro. Cotiza con DFAC.',
+    content: `
+      <h2 class="text-2xl font-bold mt-8 mb-4">Puntales para las obras de Celaya</h2>
+      <p class="mb-4">
+        Celaya es uno de los centros logísticos e industriales más importantes de Guanajuato. Su ubicación sobre el corredor Querétaro–León, la actividad de sus parques industriales y el crecimiento de fraccionamientos residenciales generan una demanda constante de equipo para cimbra. Los puntales telescópicos son indispensables en cualquier colado de losa, desde una ampliación de vivienda hasta una nave industrial.
+      </p>
+      <p class="mb-4">
+        En DFAC atendemos a constructoras, contratistas y maestros de obra de Celaya desde nuestra bodega en Santiago de Querétaro, a poco más de una hora por carretera, con inventario permanente de todos nuestros modelos.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Modelos disponibles</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Puntal 1.80 – 3.00 m:</strong> hasta 2,639 kg a altura mínima. Ideal para losas de casa habitación en fraccionamientos de Celaya.</li>
+        <li><strong>Puntal 2.20 – 4.00 m:</strong> hasta 2,313 kg a altura mínima. Para entrepisos más altos, locales y bodegas.</li>
+        <li><strong>Puntal B40 de placa 2.31 – 4.00 m:</strong> hasta 3,059 kg a altura mínima. Para obras con cargas pesadas.</li>
+        <li><strong>Puntal B50 2.80 – 5.00 m:</strong> hasta 2,518 kg a altura mínima. Para naves industriales y obras de gran altura.</li>
+      </ul>
+      <p class="mb-4">
+        Todos los modelos están fabricados bajo norma europea, certificados UNE-EN 1065, con ajuste de altura cada 10 cm mediante pin de acero reforzado de 14 mm y pintura electrostática certificada ASTM D2247-87.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Qué tipo de obras apuntalamos en Celaya?</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Vivienda y fraccionamientos:</strong> losas de entrepiso y azotea en desarrollos residenciales.</li>
+        <li><strong>Naves industriales y bodegas:</strong> losas y estructuras de mayor altura en zonas industriales y logísticas.</li>
+        <li><strong>Comercio y servicios:</strong> plazas, locales y edificios de oficinas.</li>
+        <li><strong>Obra pública:</strong> puentes, pasos vehiculares y estructuras de concreto.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Entrega en Celaya</h2>
+      <p class="mb-4">
+        Enviamos tu pedido desde Querétaro a Celaya y municipios cercanos como Apaseo el Grande, Apaseo el Alto, Villagrán y Cortazar. La entrega en El Bajío se concreta en 48 horas hábiles. Te confirmamos fecha y condiciones de flete al momento de cotizar, según el volumen de tu pedido.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Asesoría para tu cálculo</h2>
+      <p class="mb-4">
+        Si no sabes cuántos puntales necesitas, envíanos las medidas de tu losa, el espesor y la altura de entrepiso. Nuestro equipo te recomienda modelo y cantidad sin costo. También puedes complementar tu pedido con accesorios para cimbra: cuñas, moños, separadores, barra roscada y vigas, todo en un solo envío.
+      </p>
+      <p class="mb-4">
+        Cotiza tus puntales para Celaya con DFAC Querétaro y recibe tu material listo para colar.
+      </p>
+    `,
+  },
+  {
+    slug: 'puntales-para-construccion-en-leon-guanajuato',
+    title: 'Puntales Metálicos en León, Guanajuato: Guía para Constructoras y Contratistas',
+    description: 'Puntales metálicos telescópicos para obras en León, Guanajuato. Cómo elegir modelo, recomendaciones de seguridad y entrega desde Querétaro en 48 horas hábiles.',
+    date: '2026-11-19',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.04 PM.jpeg',
+    imageAlt: 'Puntales metálicos DFAC para obras de construcción en León, Guanajuato',
+    metaTitle: 'Puntales Metálicos en León, Guanajuato – DFAC',
+    metaDescription: 'Puntales telescópicos para obras en León, Gto. Modelos certificados, guía para elegir y entrega desde Querétaro en 48 h hábiles. Cotiza con DFAC.',
+    content: `
+      <h2 class="text-2xl font-bold mt-8 mb-4">León: una ciudad que no deja de construir</h2>
+      <p class="mb-4">
+        León es la ciudad más poblada de Guanajuato y uno de los motores de El Bajío. Su crecimiento hacia nuevas zonas habitacionales, los desarrollos verticales, las plazas comerciales y la actividad industrial vinculada al corredor del Bajío mantienen una demanda constante de equipo de cimbra. Para constructoras y contratistas, contar con puntales confiables y disponibles es clave para cumplir los tiempos de colado.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cómo elegir el puntal correcto para tu obra en León</h2>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li><strong>Mide la altura libre</strong> entre el piso y el fondo de la losa. El rango del puntal debe cubrirla con holgura.</li>
+        <li><strong>Considera el espesor de la losa:</strong> a mayor espesor, mayor carga por m² y más puntales por área.</li>
+        <li><strong>Revisa la capacidad a la altura real:</strong> la resistencia del puntal disminuye conforme se extiende.</li>
+        <li><strong>Piensa en la rotación:</strong> si tu empresa cuela de forma continua, un equipo certificado y con pintura de alta durabilidad reduce reposiciones.</li>
+      </ol>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Modelos DFAC</h2>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Modelo</th>
+              <th class="p-3 text-left">Rango de altura</th>
+              <th class="p-3 text-left">Carga a altura mínima</th>
+              <th class="p-3 text-left">Uso típico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Puntal estándar</td><td class="p-3">1.80 – 3.00 m</td><td class="p-3">2,639 kg</td><td class="p-3">Vivienda</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Puntal estándar</td><td class="p-3">2.20 – 4.00 m</td><td class="p-3">2,313 kg</td><td class="p-3">Comercial, entrepisos altos</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">B40 de placa</td><td class="p-3">2.31 – 4.00 m</td><td class="p-3">3,059 kg</td><td class="p-3">Cargas pesadas</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">B50</td><td class="p-3">2.80 – 5.00 m</td><td class="p-3">2,518 kg</td><td class="p-3">Naves, gran altura</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mb-4">
+        Todos certificados UNE-EN 1065, con ajuste de altura cada 10 cm y pin de acero reforzado de 14 mm.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Recomendaciones de seguridad en obra</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Apoya cada puntal sobre superficie firme y nivelada; usa durmientes en terreno natural.</li>
+        <li>Coloca los puntales en malla regular, sin huecos ni concentraciones.</li>
+        <li>Verifica que el pin quede completamente insertado antes de cargar.</li>
+        <li>No retires puntales antes de que el concreto alcance la resistencia indicada por el responsable de obra.</li>
+        <li>Revisa el equipo antes de cada uso: puntales doblados o con rosca dañada deben retirarse.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Entrega en León desde Querétaro</h2>
+      <p class="mb-4">
+        Desde nuestra bodega en Santiago de Querétaro enviamos a León y a la zona metropolitana (Silao, San Francisco del Rincón, Purísima del Rincón). La entrega en El Bajío se concreta en 48 horas hábiles; te confirmamos fecha y flete al cotizar.
+      </p>
+      <p class="mb-4">
+        Envíanos los datos de tu losa y te ayudamos a calcular cantidad y modelo sin costo.
+      </p>
+    `,
+  },
+  {
+    slug: 'puntales-para-construccion-irapuato-salamanca',
+    title: 'Puntales para Construcción en Irapuato y Salamanca: Equipo Certificado para tu Obra',
+    description: 'Puntales telescópicos certificados para obras en Irapuato y Salamanca, Guanajuato. Modelos, accesorios para cimbra y entrega desde Querétaro.',
+    date: '2026-11-12',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.05 PM.jpeg',
+    imageAlt: 'Equipo de puntales DFAC para obras en Irapuato y Salamanca, Guanajuato',
+    metaTitle: 'Puntales en Irapuato y Salamanca, Gto. – DFAC',
+    metaDescription: 'Puntales telescópicos certificados UNE-EN 1065 para obras en Irapuato y Salamanca. Accesorios para cimbra y entrega desde Querétaro. Cotiza ya.',
+    content: `
+      <h2 class="text-2xl font-bold mt-8 mb-4">Construcción en el corazón industrial de Guanajuato</h2>
+      <p class="mb-4">
+        Irapuato y Salamanca forman parte del corredor industrial de El Bajío. Parques industriales, proveedores de la industria automotriz, infraestructura energética y nuevos desarrollos habitacionales hacen de esta zona un punto de alta actividad constructiva. En todas estas obras, el apuntalamiento de losas y estructuras de concreto exige equipo confiable.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Puntales certificados para cada tipo de obra</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Vivienda (Irapuato y Salamanca):</strong> el puntal de 1.80 – 3.00 m, con hasta 2,639 kg a altura mínima, cubre la mayoría de losas de casa habitación.</li>
+        <li><strong>Comercio y oficinas:</strong> el puntal de 2.20 – 4.00 m, con hasta 2,313 kg a altura mínima, para entrepisos más altos.</li>
+        <li><strong>Industria y cargas pesadas:</strong> el puntal B40 de placa (2.31 – 4.00 m, hasta 3,059 kg) y el B50 (2.80 – 5.00 m, hasta 2,518 kg) para naves y estructuras de gran altura.</li>
+      </ul>
+      <p class="mb-4">
+        Fabricados bajo norma europea y certificados UNE-EN 1065, con regulación de altura cada 10 cm y pintura electrostática certificada ASTM D2247-87 para mayor vida útil a la intemperie.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Completa tu sistema de cimbra</h2>
+      <p class="mb-4">
+        Además de puntales, en DFAC Querétaro surtimos los accesorios que tu obra necesita para cimbrar en un solo pedido:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Cuñas metálicas y moños para cimbra de muros y trabes.</li>
+        <li>Barra roscada, cono y tuerca mariposa para sistemas de cimbra de muros.</li>
+        <li>Vigas para cimbra y separadores.</li>
+        <li>Bases y crucetas para puntales.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Entrega en Irapuato y Salamanca</h2>
+      <p class="mb-4">
+        Enviamos desde nuestra bodega en Prolongación Bernardo Quintana, Santiago de Querétaro. La entrega en El Bajío se concreta en 48 horas hábiles; al cotizar te confirmamos fecha y condiciones de flete según tu pedido. También atendemos Abasolo, Pueblo Nuevo, Valle de Santiago y Villagrán.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Cuántos puntales necesitas?</h2>
+      <p class="mb-4">
+        Como referencia, una losa residencial de 10–12 cm requiere aproximadamente un puntal por cada 1.0 a 1.2 m². Para un cálculo exacto, envíanos medidas, espesor y altura de entrepiso por WhatsApp y te respondemos con la cantidad, el modelo recomendado y tu cotización sin costo.
+      </p>
+    `,
+  },
+  {
     slug: 'puntales-telescopicos-en-queretaro',
     title: 'Puntales Telescópicos en Querétaro: Cómo Elegir el Modelo Ideal para tu Obra',
     description: 'Conoce los diferentes modelos de puntales telescópicos disponibles en Querétaro y aprende a elegir el adecuado según las necesidades de tu proyecto de construcción en El Bajío.',
