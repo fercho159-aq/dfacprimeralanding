@@ -106,12 +106,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             gtag('js', new Date());
 
             gtag('config', 'G-KLDB6HS5TB');
+            gtag('config', 'AW-987044751');
           `}
         </Script>
       </head>
       <body className={cn("font-body antialiased min-h-screen")}>
         {children}
         <Toaster />
+        {/* Google Ads WhatsApp conversion */}
+        <Script id="google-ads-conversion" strategy="afterInteractive">
+          {`
+            function gtag_report_conversion(url) {
+              var callback = function () {
+                if (typeof(url) != 'undefined') {
+                  window.open(url, '_blank');
+                }
+              };
+              gtag('event', 'conversion', {
+                'send_to': 'AW-987044751/EqbqCPHnpdEcEI-31NYD',
+                'event_callback': callback
+              });
+              return false;
+            }
+          `}
+        </Script>
       </body>
     </html>
   );
