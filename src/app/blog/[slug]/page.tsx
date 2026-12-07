@@ -112,15 +112,6 @@ export default async function BlogPostPage({ params }: Props) {
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 inline-flex items-center gap-2 rounded-md bg-green-500 px-6 py-3 font-semibold text-white hover:bg-green-600 transition-colors"
-            onClick={(e) => {
-              e.preventDefault();
-              const url = "https://wa.me/524421550415?text=Hola,%20me%20gustaría%20solicitar%20una%20cotización.";
-              if (typeof window !== 'undefined' && typeof (window as any).gtag_report_conversion === 'function') {
-                (window as any).gtag_report_conversion(url);
-              } else {
-                window.open(url, '_blank');
-              }
-            }}
           >
             <svg
               className="h-5 w-5"
