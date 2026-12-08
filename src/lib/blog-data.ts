@@ -12,6 +12,123 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'carga-admisible-puntales-queretaro-tabla-por-altura',
+    title: 'Carga de un puntal metálico por altura: tabla técnica de los modelos DFAC en Querétaro',
+    description: 'Tabla de carga por altura de los 4 puntales DFAC disponibles en Querétaro (1.80–3.00, 2.20–4.00, B40 y B50), con datos de ficha técnica UNE-EN 1065, explicación del pandeo con la fórmula de Euler y ejemplos de cálculo para vivienda en Juriquilla y naves en El Marqués.',
+    date: '2026-12-08',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.06 PM.jpeg',
+    imageAlt: 'Puntales metálicos DFAC a distintas alturas bajo cimbra de losa en obra de Querétaro',
+    metaTitle: 'Carga de un puntal por altura – Tabla técnica Querétaro',
+    metaDescription: 'Cuánto aguanta un puntal metálico a cada altura: tabla de ficha técnica de los modelos DFAC en Querétaro, pandeo explicado y ejemplos de cálculo para El Bajío.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> un puntal metálico <strong>no tiene una sola capacidad</strong>: aguanta mucho más recogido que extendido. El puntal DFAC de 1.80–3.00 m pasa de <strong>2,639 kg a 1.80 m</strong> a solo <strong>1,020 kg a 3.00 m</strong>; el B50 baja de <strong>2,518 kg a 2.80 m</strong> a <strong>612 kg a 5.00 m</strong>. La causa es el <strong>pandeo</strong>. Para calcular tu obra en Querétaro usa siempre la carga de la ficha técnica <em>a tu altura real de trabajo</em>, nunca la “carga máxima” del catálogo.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Qué significa la carga de un puntal?</h2>
+      <p class="mb-4">
+        La ficha técnica de cada puntal indica, para cada altura de extensión, la carga vertical centrada que el puntal soporta conforme a la norma europea <strong>UNE-EN 1065</strong>. Cuando un proveedor anuncia “puntal de 3,000 kg”, casi siempre se refiere a la <strong>altura mínima</strong>, que es la condición más favorable. En una obra real del Bajío —una casa en Juriquilla con entrepiso de 2.70 m o una nave en El Marqués con 4.50 m libres— el puntal trabaja extendido y su capacidad es bastante menor.
+      </p>
+      <p class="mb-4">
+        Por eso en DFAC Querétaro entregamos cada modelo con su <strong>tabla de carga por altura</strong>, la misma que resumimos aquí.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Tabla técnica: carga por altura de los puntales DFAC en Querétaro</h2>
+      <p class="mb-4">Valores de ficha técnica (redondeados al kilo) de los cuatro modelos que manejamos en nuestra bodega de Santiago de Querétaro:</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Altura de trabajo</th>
+              <th class="p-3 text-left">Puntal 1.80–3.00 m<br><span class="font-normal text-xs">tubo 56/48 mm · S235 JR</span></th>
+              <th class="p-3 text-left">Puntal 2.20–4.00 m<br><span class="font-normal text-xs">tubo 60/56 mm · S235 JR</span></th>
+              <th class="p-3 text-left">B40 de placa 2.31–4.00 m<br><span class="font-normal text-xs">tubo 76/60 mm · S235 JR</span></th>
+              <th class="p-3 text-left">B50 2.80–5.00 m<br><span class="font-normal text-xs">tubo 80/70 mm · S355 JR</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">1.80 m</td><td class="p-3">2,639 kg</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2.00 m</td><td class="p-3">2,294 kg</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">2.30 m</td><td class="p-3">1,735 kg</td><td class="p-3">2,313 kg</td><td class="p-3">3,059 kg</td><td class="p-3">—</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2.50 m</td><td class="p-3">1,468 kg</td><td class="p-3">1,958 kg</td><td class="p-3">2,610 kg</td><td class="p-3">—</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">2.70 m</td><td class="p-3">1,259 kg</td><td class="p-3">1,678 kg</td><td class="p-3">2,238 kg</td><td class="p-3">—</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2.80 m</td><td class="p-3">1,171 kg</td><td class="p-3">1,561 kg</td><td class="p-3">2,081 kg</td><td class="p-3">2,518 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">3.00 m</td><td class="p-3">1,020 kg</td><td class="p-3">1,359 kg</td><td class="p-3">1,813 kg</td><td class="p-3">2,183 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">3.50 m</td><td class="p-3">—</td><td class="p-3">999 kg</td><td class="p-3">1,332 kg</td><td class="p-3">1,588 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">4.00 m</td><td class="p-3">—</td><td class="p-3">765 kg</td><td class="p-3">1,020 kg</td><td class="p-3">1,207 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">4.50 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">949 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">5.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">612 kg</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">“—” = altura fuera del rango del modelo. Datos de ficha técnica conforme a UNE-EN 1065 para carga centrada, puntal vertical y con plato base apoyado en firme. Si tu altura cae entre dos filas, usa la fila de <strong>mayor</strong> altura. Pídenos la ficha completa con valores cada 10 cm.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Pandeo y fórmula de Euler: por qué la carga cae con la altura</h2>
+      <p class="mb-4">
+        Un puntal es una <strong>columna esbelta a compresión</strong>. Cuando se extiende, no falla porque el acero se aplaste sino porque se flexiona lateralmente de golpe: eso es el <strong>pandeo</strong>. La carga a la que ocurre la describe la fórmula de Euler:
+      </p>
+      <p class="mb-4 text-center font-mono bg-slate-100 p-4 rounded-lg">P<sub>cr</sub> = π² · E · I / (K · L)²</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>E</strong>: módulo de elasticidad del acero (≈ 2.1 × 10⁶ kg/cm²), igual en todos los modelos.</li>
+        <li><strong>I</strong>: momento de inercia del tubo. Aumenta mucho con el diámetro: por eso el B40 (tubo de 76 mm) aguanta más que el puntal ligero de 56 mm a la misma altura.</li>
+        <li><strong>K</strong>: factor de longitud efectiva; para un puntal apoyado en base y cabezal se toma K ≈ 1.</li>
+        <li><strong>L</strong>: longitud libre, es decir, la altura de trabajo.</li>
+      </ul>
+      <p class="mb-4">
+        Lo decisivo es que <strong>L está al cuadrado</strong>. Las fichas de los puntales DFAC lo confirman: el B40 pasa de 2.30 a 4.00 m (1.74 veces más largo) y su carga cae de 3,059 a 1,020 kg, prácticamente un tercio, justo lo que predice Euler (1 / 1.74² ≈ 0.33). En el B50 la caída final es incluso mayor que la teórica —de 949 kg a 4.50 m a 612 kg a 5.00 m— porque en la última extensión el traslape entre tubo exterior e interior es mínimo y la pieza pierde rigidez.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Dos ejemplos de cálculo en El Bajío</h2>
+      <p class="mb-4"><strong>Ejemplo 1 — Casa en Juriquilla:</strong> losa maciza de 12 cm y entrepiso de 2.70 m.</p>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li>Carga de diseño: (0.12 × 2,400 + 150) × 1.5 = <strong>657 kg/m²</strong>.</li>
+        <li>Puntal 1.80–3.00 m a 2.70 m = <strong>1,259 kg</strong>.</li>
+        <li>Área máxima por puntal: 1,259 ÷ 657 ≈ <strong>1.9 m²</strong> (retícula teórica de 1.38 × 1.38 m).</li>
+      </ol>
+      <p class="mb-4">
+        En campo recomendamos quedarse en <strong>1 puntal por m²</strong> para losas de 12 cm, como indica nuestra <a href="/blog/cuantos-puntales-por-m2-de-losa-queretaro" class="text-blue-600 underline">guía de puntales por m² en Querétaro</a>: la diferencia cubre voladizos, bordes, trabes y descargas irregulares de concreto.
+      </p>
+      <p class="mb-4"><strong>Ejemplo 2 — Nave en El Marqués:</strong> losa de 20 cm sobre entrepiso de 4.50 m.</p>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li>Carga de diseño: (0.20 × 2,400 + 150) × 1.5 = <strong>945 kg/m²</strong>.</li>
+        <li>Único modelo que llega a 4.50 m: B50, con <strong>949 kg</strong> a esa altura.</li>
+        <li>Área máxima por puntal: 949 ÷ 945 ≈ <strong>1.0 m²</strong>, es decir, una retícula cerrada de 1.0 × 1.0 m.</li>
+      </ol>
+      <p class="mb-4">
+        El mismo B50 a 3.00 m soportaría 2,183 kg y permitiría más del doble de separación. Cuando la altura libre es grande, conviene evaluar con nuestro equipo alternativas como torres de carga o apoyos intermedios antes de llenar la nave de puntales.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Factores de obra que reducen la capacidad</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Terreno recién nivelado:</strong> en fraccionamientos nuevos de Corregidora, El Pueblito o Zibatá el relleno se asienta; sin durmiente de madera o firme, el puntal se hunde y sobrecarga a sus vecinos.</li>
+        <li><strong>Falta de verticalidad:</strong> 1–2° de inclinación introducen flexión y reducen la carga real.</li>
+        <li><strong>Pin improvisado:</strong> sustituir el pin de acero de 14 mm por varilla corrugada compromete toda la tabla.</li>
+        <li><strong>Tubo golpeado u oxidado:</strong> una abolladura reduce el momento de inercia del tubo y, con él, la carga de pandeo.</li>
+        <li><strong>Carga excéntrica:</strong> un cabezal mal centrado bajo la madrina transmite momentos que el puntal no está diseñado para soportar.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cuánto peso aguanta un puntal metálico?</p><p>Depende del modelo y la altura. Con los modelos DFAC en Querétaro va de <strong>3,059 kg</strong> (B40 a 2.30 m) a <strong>612 kg</strong> (B50 totalmente extendido a 5.00 m). Consulta la tabla a tu altura real.</p></div>
+        <div><p class="font-bold">¿Qué puntal conviene para una losa de casa en Querétaro?</p><p>Para entrepisos de 2.40 a 2.80 m, el puntal de 1.80–3.00 m es el más eficiente. Si el entrepiso supera 2.80 m, el de 2.20–4.00 m o el B40 mantienen mejor la capacidad.</p></div>
+        <div><p class="font-bold">¿Qué hago si mi altura está entre dos valores de la tabla?</p><p>Toma el valor de la altura inmediata superior. Por ejemplo, a 2.65 m usa la fila de 2.70 m. Así quedas del lado seguro.</p></div>
+        <div><p class="font-bold">¿Por qué el B50 aguanta menos que el B40 a 3.00 m?</p><p>No es así: a 3.00 m el B50 soporta 2,183 kg frente a 1,813 kg del B40. El B40 sólo es superior en alturas bajas (2.30–2.70 m), donde el B50 ni siquiera alcanza a cerrar.</p></div>
+        <div><p class="font-bold">¿Me dan la ficha técnica para mi memoria de cálculo?</p><p>Sí. Enviamos la ficha de cada modelo con su tabla de carga cada 10 cm junto con la cotización, útil para el perito o la supervisión de obra.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Entrega en Querétaro y El Bajío</h2>
+      <p class="mb-4">
+        Despachamos desde nuestra bodega en Santiago de Querétaro a la zona metropolitana —Juriquilla, El Refugio, Centro Sur, Zibatá—, El Marqués, Corregidora, Huimilpan y San Juan del Río, y a Celaya, Irapuato, Salamanca y León en Guanajuato. Entrega en <strong>menos de 24 horas</strong> en la zona metropolitana de Querétaro y en <strong>48 horas hábiles</strong> en el resto de El Bajío; manejamos venta y renta.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿No sabes qué puntal aguanta tu losa?</p>
+        <p class="mb-4">Equipo técnico DFAC Querétaro — más de 12 años asesorando obras en Querétaro y El Bajío. Mándanos espesor de losa y altura de entrepiso y te decimos el modelo y la cantidad exacta sin costo.</p>
+        <a href="https://wa.me/524421550415?text=Hola,%20quiero%20calcular%20puntales%20para%20mi%20obra%20en%20Quer%C3%A9taro." target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Calcular mi apuntalamiento por WhatsApp</a>
+      </div>
+    `,
+  },
+  {
     slug: 'cuantos-puntales-por-m2-de-losa-queretaro',
     title: '¿Cuántos puntales necesito por m² de losa? Guía de cálculo para obras en Querétaro',
     description: 'Aprende a calcular cuántos puntales necesitas por m² de losa según espesor y altura. Fórmula, tablas y ejemplos para obras en Querétaro, El Marqués, Corregidora y El Bajío.',
