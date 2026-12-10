@@ -558,7 +558,43 @@ export default function Home() {
             </div>
           </div>
         </section>
-        
+
+        <section id="videos" className="py-16 md:py-24 px-4">
+          <div className="container mx-auto">
+            <div className="text-center max-w-2xl mx-auto mb-12">
+              <h2 className="text-3xl font-bold text-primary">Videos Informativos del Puntal</h2>
+              <p className="text-muted-foreground mt-2">
+                Peso real, comparativas con polín de madera, medidas y calidad.
+                Conoce el puntal metálico en acción antes de cotizar.
+              </p>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
+              {[
+                { src: "/videos/puntal-1.mp4", title: "¿Sabes cuánto pesa un puntal?", desc: "Peso real y qué significa para tu obra" },
+                { src: "/videos/puntal-3.mp4", title: "Del polín al puntal", desc: "Por qué el puntal metálico sustituye al polín" },
+                { src: "/videos/puntal-4.mp4", title: "Guía rápida de puntales", desc: "Medidas, calidad y reparación" },
+                { src: "/videos/puntal-5.mp4", title: "Metal vs. madera", desc: "Comparativo metal vs. polín de madera" },
+              ].map((video) => (
+                <div key={video.src} className="group">
+                  <div className="aspect-[9/16] bg-black rounded-lg overflow-hidden shadow-lg">
+                    <video
+                      controls
+                      preload="metadata"
+                      playsInline
+                      className="w-full h-full object-cover"
+                    >
+                      <source src={video.src} type="video/mp4" />
+                      Tu navegador no soporta la reproducción de video.
+                    </video>
+                  </div>
+                  <h3 className="mt-3 text-sm md:text-base font-semibold text-center">{video.title}</h3>
+                  <p className="text-xs text-muted-foreground text-center mt-1">{video.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section id="testimonios" className="py-16 md:py-24 px-4">
             <div className="container mx-auto">
                 <div className="text-center max-w-2xl mx-auto mb-12">
