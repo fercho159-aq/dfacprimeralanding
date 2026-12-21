@@ -2,7 +2,7 @@
 
 Sitio **independiente** de puntales.com.mx (CDMX). No copiar notas de allá: mismo tema puede repetirse, pero con keywords, ejemplos, colonias y municipios del Bajío.
 
-**Cada lunes** la tarea programada `dfac-puntales-mx-blog-lunes` publica la siguiente nota de esta lista en `src/lib/blog-data.ts`.
+**Cada lunes** la tarea programada `dfac-puntales-mx-blog-lunes-2` publica la siguiente nota de esta lista en `src/lib/blog-data.ts`.
 
 ---
 
@@ -13,7 +13,10 @@ Publicada el 2026-12-08 en https://www.puntales.mx/blog/carga-admisible-puntales
 
 ---
 
-## 📅 Nota B7 — Lunes 2026-12-14
+## ✅ Nota B7 — 2026-12-21 — Publicada (atrasada del 14 dic)
+
+URL: https://www.puntales.mx/blog/renta-vs-compra-puntales-queretaro-2027
+
 
 Título: **Renta vs. compra de puntales en Querétaro: ¿qué conviene en 2027?**
 Slug: `renta-vs-compra-puntales-queretaro-2027`
@@ -23,7 +26,10 @@ Enfoque: comparativo por escenarios (obra de 3, 6 y 12 meses; constructora con f
 
 ---
 
-## 📅 Nota B8 — Lunes 2026-12-21
+## ✅ Nota B8 — 2026-12-21 — Publicada
+
+URL: https://www.puntales.mx/blog/puntales-naves-industriales-el-marques-bajio
+
 
 Título: **Puntales para naves industriales en El Marqués, Colón y los parques industriales del Bajío**
 Slug: `puntales-naves-industriales-el-marques-bajio`
