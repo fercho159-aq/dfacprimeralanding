@@ -12,6 +12,220 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'puntales-naves-industriales-el-marques-bajio',
+    title: 'Puntales para naves industriales en El Marqués, Colón y los parques industriales del Bajío',
+    description: 'Cómo apuntalar losas de 15 a 25 cm a 4–5 m de altura en naves y mezzanines de El Marqués, Colón, la zona del Aeropuerto Intercontinental de Querétaro y Apaseo: modelo B50, retícula por espesor y por qué la carga cae a 612 kg a 5.00 m.',
+    date: '2026-12-21',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.08 PM.jpeg',
+    imageAlt: 'Puntales metálicos DFAC de gran altura bajo cimbra de losa en nave industrial de El Marqués, Querétaro',
+    metaTitle: 'Puntales para naves industriales en El Marqués y el Bajío',
+    metaDescription: 'Apuntalamiento de losas de 15–25 cm a 4–5 m en naves de El Marqués, Colón y Apaseo: modelo B50, retícula por espesor y carga real por altura. Guía DFAC Querétaro.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> en naves industriales y mezzanines del Bajío las losas de <strong>15 a 25 cm</strong> suelen colarse a <strong>4–5 m de altura</strong>. A esa altura el único modelo DFAC que alcanza es el <strong>B50 (2.80–5.00 m)</strong>, y su carga cae de <strong>1,207 kg a 4.00 m</strong> a <strong>612 kg a 5.00 m</strong>. Resultado: subir de 4 a 5 m casi <strong>duplica</strong> el número de puntales por m². Planear la altura de apoyo es la decisión que más cambia el costo del apuntalamiento.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">El tipo de obra en los parques industriales de Querétaro</h2>
+      <p class="mb-4">
+        El corredor industrial de <strong>El Marqués</strong>, la zona de <strong>Colón</strong> alrededor del <strong>Aeropuerto Intercontinental de Querétaro</strong> y los desarrollos de <strong>Apaseo el Grande</strong> concentran naves logísticas, plantas de manufactura y centros de distribución. En estas obras el apuntalamiento aparece sobre todo en:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Mezzanines de oficinas y bodegas</strong> dentro de la nave, con losa a 3–4 m del piso.</li>
+        <li><strong>Edificios de oficinas anexos</strong> de 2 o 3 niveles, con entrepisos más altos que en vivienda.</li>
+        <li><strong>Losas de cuartos eléctricos, andenes y casetas</strong>, a menudo de mayor espesor.</li>
+        <li><strong>Losas a doble altura</strong> en recepciones y áreas de exhibición, de 4.50 a 5.00 m.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Por qué el B50 baja a 612 kg a 5.00 m</h2>
+      <p class="mb-4">
+        Un puntal trabaja como columna esbelta: al extenderse, la falla deja de ser por aplastamiento y pasa a ser por <strong>pandeo</strong>, que depende del cuadrado de la longitud. Lo explicamos con detalle en la <a href="/blog/carga-admisible-puntales-queretaro-tabla-por-altura" class="text-blue-600 underline">tabla técnica de carga por altura</a>. Estos son los valores de ficha de los modelos que llegan a alturas industriales:
+      </p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Altura de trabajo</th>
+              <th class="p-3 text-left">Puntal 2.20–4.00 m</th>
+              <th class="p-3 text-left">B40 de placa 2.31–4.00 m</th>
+              <th class="p-3 text-left">B50 2.80–5.00 m</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">3.00 m</td><td class="p-3">1,359 kg</td><td class="p-3">1,813 kg</td><td class="p-3">2,183 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">3.50 m</td><td class="p-3">999 kg</td><td class="p-3">1,332 kg</td><td class="p-3">1,588 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">4.00 m</td><td class="p-3">765 kg</td><td class="p-3">1,020 kg</td><td class="p-3">1,207 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">4.50 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">949 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">5.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">612 kg</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">Valores de ficha técnica conforme a UNE-EN 1065, carga centrada, puntal vertical y plato base apoyado en firme. “—” = fuera del rango del modelo.</p>
+      </div>
+      <p class="mb-4">
+        Entre 4.50 y 5.00 m la caída es mayor de lo que predice la teoría porque en la última extensión el traslape entre el tubo exterior y el interior es mínimo y la pieza pierde rigidez.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Retícula por espesor de losa a 4.00, 4.50 y 5.00 m</h2>
+      <p class="mb-4">
+        Carga de diseño = (espesor × 2,400 + 150 kg/m² de carga viva) × 1.5. Con ella: 15 cm = <strong>765 kg/m²</strong>; 20 cm = <strong>945 kg/m²</strong>; 25 cm = <strong>1,125 kg/m²</strong>. El área máxima por puntal es la carga del B50 a esa altura dividida entre la carga de diseño:
+      </p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Espesor de losa</th>
+              <th class="p-3 text-left">B50 a 4.00 m<br><span class="font-normal text-xs">1,207 kg</span></th>
+              <th class="p-3 text-left">B50 a 4.50 m<br><span class="font-normal text-xs">949 kg</span></th>
+              <th class="p-3 text-left">B50 a 5.00 m<br><span class="font-normal text-xs">612 kg</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">15 cm</td><td class="p-3">1.58 m² · retícula 1.26 m</td><td class="p-3">1.24 m² · retícula 1.11 m</td><td class="p-3">0.80 m² · retícula 0.89 m</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">20 cm</td><td class="p-3">1.28 m² · retícula 1.13 m</td><td class="p-3">1.00 m² · retícula 1.00 m</td><td class="p-3">0.65 m² · retícula 0.81 m</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">25 cm</td><td class="p-3">1.07 m² · retícula 1.03 m</td><td class="p-3">0.84 m² · retícula 0.92 m</td><td class="p-3">0.54 m² · retícula 0.74 m</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">Áreas máximas teóricas por puntal. Bajo trabes, en bordes, voladizos y zonas de descarga de concreto se densifica. El responsable estructural valida el arreglo final.</p>
+      </div>
+      <p class="mb-4">
+        Ejemplo: un mezzanine de <strong>100 m²</strong> con losa de 20 cm requiere del orden de <strong>78 puntales</strong> si se apuntala a 4.00 m, pero unos <strong>154</strong> si se apuntala a 5.00 m. Mismo concreto, el doble de equipo. Para el método completo revisa la <a href="/blog/cuantos-puntales-por-m2-de-losa-queretaro" class="text-blue-600 underline">guía de puntales por m² en Querétaro</a>.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cómo reducir la altura de apuntalamiento</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Usa madrinas y vigas más peraltadas:</strong> el puntal llega al fondo de la cimbra, no al de la losa; cada centímetro de viga que agregas es altura que el puntal no tiene que cubrir.</li>
+        <li><strong>Apoyos intermedios o torres de carga:</strong> en alturas cercanas a 5 m conviene evaluar con nuestro equipo una plataforma intermedia o torres antes de llenar la nave de puntales.</li>
+        <li><strong>Mezzanine a 3.00–3.50 m:</strong> a 3.50 m el B50 todavía da 1,588 kg; con losa de 15 cm eso son 2.08 m² por puntal, casi el triple que a 5.00 m.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cuidados específicos en obra industrial</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Firme de la nave:</strong> si el piso industrial ya está colado, apoya el plato sobre él; si aún es terreno compactado, usa durmiente de madera corrido para repartir la carga.</li>
+        <li><strong>Verticalidad a gran altura:</strong> en 5 m, una pequeña inclinación desplaza el cabezal varios centímetros y genera carga excéntrica. Revisa plomo en dos direcciones.</li>
+        <li><strong>Arriostrado:</strong> a partir de 4 m arriostra los puntales entre sí para reducir la longitud libre de pandeo y evitar desplomes.</li>
+        <li><strong>Tráfico de montacargas:</strong> delimita el área apuntalada; un golpe a un puntal extendido a 5 m es suficiente para sacarlo de plomo.</li>
+        <li><strong>Seguridad:</strong> trabajos en altura bajo la <a href="/blog/normas-de-seguridad-puntales-obras-queretaro" class="text-blue-600 underline">NOM-031-STPS-2011 y demás normas de seguridad</a>.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Qué puntal se usa para una nave de 5 m de altura?</p><p>El B50 de 2.80–5.00 m, el único modelo DFAC que alcanza esa altura. A 5.00 m su ficha marca 612 kg, por lo que la retícula debe ser cerrada.</p></div>
+        <div><p class="font-bold">¿Cuántos puntales necesito para un mezzanine de 100 m²?</p><p>Depende del espesor y la altura. Con losa de 20 cm, del orden de 78 puntales B50 a 4.00 m o unos 154 a 5.00 m, más refuerzo bajo trabes.</p></div>
+        <div><p class="font-bold">¿Puedo usar el B40 en lugar del B50?</p><p>Solo hasta 4.00 m, donde el B40 marca 1,020 kg contra 1,207 kg del B50. Por encima de 4.00 m el B40 ya no alcanza.</p></div>
+        <div><p class="font-bold">¿Entregan en los parques industriales de El Marqués y Colón?</p><p>Sí. El Marqués está dentro de la zona metropolitana, con entrega en menos de 24 horas. Colón y Apaseo el Grande, en 48 horas hábiles.</p></div>
+        <div><p class="font-bold">¿Me dan la ficha técnica para la memoria de cálculo del proyecto?</p><p>Sí, enviamos la ficha de cada modelo con su tabla de carga cada 10 cm, lista para el perito o la supervisión.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Entrega en Querétaro y El Bajío</h2>
+      <p class="mb-4">
+        Despachamos desde nuestra bodega en Prolongación Bernardo Quintana, Santiago de Querétaro. Entrega en <strong>menos de 24 horas</strong> en la zona metropolitana de Querétaro (incluidos El Marqués y Corregidora) y en <strong>48 horas hábiles</strong> al resto de El Bajío: Colón, San Juan del Río, Apaseo, Celaya, Irapuato, Salamanca y León. Venta y renta de los cuatro modelos; consulta el <a href="/#modelos" class="text-blue-600 underline">catálogo de modelos</a>.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Apuntalas una nave o un mezzanine en el Bajío?</p>
+        <p class="mb-4">Equipo técnico DFAC Querétaro — más de 12 años asesorando obras en Querétaro y El Bajío. Mándanos espesor de losa, altura libre y m² y te decimos modelo, retícula y cantidad sin costo.</p>
+        <a href="https://wa.me/524421550415?text=Hola,%20necesito%20puntales%20para%20una%20nave%20industrial%20en%20el%20Baj%C3%ADo." target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Cotizar puntales para nave por WhatsApp</a>
+      </div>
+    `,
+  },
+  {
+    slug: 'renta-vs-compra-puntales-queretaro-2027',
+    title: 'Renta vs. compra de puntales en Querétaro: ¿qué conviene en 2027?',
+    description: 'Cómo decidir entre rentar o comprar puntales metálicos en Querétaro y El Bajío: fórmula del punto de equilibrio, escenarios de obra de 3, 6 y 12 meses, flotilla propia y los costos que casi nadie suma.',
+    date: '2026-12-21',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.07 PM.jpeg',
+    imageAlt: 'Lote de puntales metálicos DFAC listos para entrega en renta o venta en bodega de Querétaro',
+    metaTitle: 'Renta vs. compra de puntales en Querétaro 2027',
+    metaDescription: '¿Rentar o comprar puntales en Querétaro? Fórmula del punto de equilibrio, escenarios de 3, 6 y 12 meses y costos ocultos de la compra. Guía DFAC Querétaro.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> la regla para decidir es una división: <strong>meses de equilibrio = precio de compra por pieza ÷ renta mensual por pieza</strong>. Si vas a usar los puntales <strong>más meses</strong> que ese resultado en los próximos 12 meses, conviene comprar; si son menos, conviene rentar. Antes de decidir suma lo que la compra trae detrás: mantenimiento, almacenaje, pérdida de piezas y traslados entre obras en El Bajío.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">La fórmula del punto de equilibrio</h2>
+      <p class="mb-4 text-center font-mono bg-slate-100 p-4 rounded-lg">Meses de equilibrio = Precio de compra ÷ Renta mensual</p>
+      <p class="mb-4">
+        Pide la misma cotización en las dos modalidades —mismo modelo, misma cantidad, mismo destino— y divide. El resultado te dice cuántos meses de renta equivalen a comprar el equipo. Compáralo con los <strong>meses reales de uso</strong> que tienes programados en el año, no solo con la obra actual:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Meses de uso &lt; meses de equilibrio:</strong> renta.</li>
+        <li><strong>Meses de uso &gt; meses de equilibrio:</strong> compra, siempre que tengas dónde guardar y mantener el equipo.</li>
+        <li><strong>Muy parecidos:</strong> decide por los costos indirectos de la sección siguiente, o considera un esquema mixto.</li>
+      </ul>
+      <p class="mb-4">
+        Los precios cambian por modelo y volumen, así que el cálculo se hace con <strong>tu cotización</strong>, no con promedios. En DFAC Querétaro te enviamos ambas modalidades lado a lado para que hagas la división en un minuto.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Escenarios típicos en Querétaro</h2>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Escenario</th>
+              <th class="p-3 text-left">Uso del equipo</th>
+              <th class="p-3 text-left">Tendencia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Casa en Juriquilla o El Refugio, 1–2 losas</td><td class="p-3">Pocas semanas por colado; obra de unos 3 meses</td><td class="p-3"><strong>Rentar</strong></td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Edificio de departamentos en Corregidora, 4–6 niveles</td><td class="p-3">Rotación piso por piso durante unos 6 meses</td><td class="p-3"><strong>Comparar con la fórmula</strong></td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Nave con oficinas en El Marqués</td><td class="p-3">Equipo inmovilizado varios meses, alturas de 4–5 m</td><td class="p-3"><strong>Comparar</strong>; el B50 suele usarse solo en esa obra</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Constructora con flotilla y 3+ obras al año</td><td class="p-3">Equipo en uso casi todo el año (unos 12 meses)</td><td class="p-3"><strong>Comprar la base</strong> y rentar los picos</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mb-4">
+        En el edificio de Corregidora, por ejemplo, el puntal 1.80–3.00 m se reutiliza en cada nivel: si la obra dura más que los meses de equilibrio, la compra empieza a ganar. En la nave, en cambio, el B50 que necesitas para 4–5 m de altura (ver la <a href="/blog/carga-admisible-puntales-queretaro-tabla-por-altura" class="text-blue-600 underline">tabla de carga por altura</a>) quizá no vuelva a usarse en tu siguiente obra de vivienda: ahí la renta suele tener más sentido aunque la obra sea larga.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Lo que la compra trae detrás</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Mantenimiento:</strong> limpieza de concreto, engrase de rosca y revisión del pin después de cada obra. Un puntal con rosca trabada o pin improvisado pierde la carga de su ficha.</li>
+        <li><strong>Almacenaje:</strong> bodega o patio techado; el puntal a la intemperie se oxida, sobre todo con las lluvias de verano del Bajío.</li>
+        <li><strong>Pérdida de piezas:</strong> en obras con mucho personal se pierden puntales, platos y pines. Marca y numera tu equipo.</li>
+        <li><strong>Traslados:</strong> mover la flotilla de El Marqués a San Juan del Río o a Celaya tiene costo de flete y de cuadrilla.</li>
+        <li><strong>Inventario incorrecto:</strong> comprar un solo modelo te obliga a rentar el resto cuando cambia la altura de entrepiso.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Lo que la renta resuelve</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Sin capital inmovilizado ni bodega propia.</li>
+        <li>El modelo adecuado para cada altura, sin quedarte con equipo que no usas.</li>
+        <li>Equipo revisado antes de cada entrega, con su ficha técnica.</li>
+        <li>Puedes ampliar cantidades en los picos de la obra.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">El esquema mixto: base propia + renta en picos</h2>
+      <p class="mb-4">
+        Para constructoras con varias obras al año en Querétaro, El Marqués y Corregidora, la combinación más eficiente suele ser <strong>comprar el modelo que más se repite</strong> (normalmente el 1.80–3.00 m para entrepisos de vivienda) y <strong>rentar</strong> los modelos de altura —B40 y B50— y las cantidades extra cuando varias obras coinciden.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Aspecto fiscal</h2>
+      <p class="mb-4">
+        La renta se deduce como gasto en el ejercicio en que se paga; la compra es un activo que se deduce vía depreciación a lo largo de varios años. Qué conviene depende de la utilidad de tu empresa: consulta a tu contador. Esta guía no sustituye asesoría fiscal.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cómo calculo si me conviene comprar o rentar puntales?</p><p>Divide el precio de compra por pieza entre la renta mensual por pieza. Si usarás el equipo más meses que ese resultado en el próximo año, compra; si no, renta.</p></div>
+        <div><p class="font-bold">¿Cuánto se deprecia un puntal metálico?</p><p>Un puntal bien mantenido conserva su capacidad de ficha muchos años; lo que se desgasta son rosca, pin y plato. Su valor de reventa depende de ese estado.</p></div>
+        <div><p class="font-bold">¿Qué mantenimiento necesita un puntal propio?</p><p>Limpiar el concreto adherido, engrasar la rosca, revisar que el pin sea el original y que el tubo no tenga golpes ni oxidación, después de cada obra.</p></div>
+        <div><p class="font-bold">¿Dónde guardo los puntales si los compro?</p><p>En un lugar techado y sobre tarimas, separados por modelo. La humedad de temporada de lluvias acelera la oxidación de la rosca.</p></div>
+        <div><p class="font-bold">¿DFAC Querétaro renta y vende?</p><p>Sí, los cuatro modelos en ambas modalidades. Pide la cotización de las dos y haz la división.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Entrega en Querétaro y El Bajío</h2>
+      <p class="mb-4">
+        Desde nuestra bodega en Prolongación Bernardo Quintana entregamos en <strong>menos de 24 horas</strong> en la zona metropolitana de Querétaro y en <strong>48 horas hábiles</strong> en el resto de El Bajío: San Juan del Río, Celaya, Irapuato, Salamanca y León. Revisa también nuestros <a href="/blog/accesorios-para-cimbra-en-queretaro" class="text-blue-600 underline">accesorios para cimbra en Querétaro</a>.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Rentar o comprar? Te mandamos las dos cotizaciones</p>
+        <p class="mb-4">Equipo técnico DFAC Querétaro — más de 12 años asesorando obras en Querétaro y El Bajío. Dinos modelo, cantidad y duración de obra y te enviamos renta y venta lado a lado.</p>
+        <a href="https://wa.me/524421550415?text=Hola,%20quiero%20comparar%20renta%20y%20compra%20de%20puntales%20en%20Quer%C3%A9taro." target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Pedir cotización de renta y venta</a>
+      </div>
+    `,
+  },
+  {
     slug: 'carga-admisible-puntales-queretaro-tabla-por-altura',
     title: 'Carga de un puntal metálico por altura: tabla técnica de los modelos DFAC en Querétaro',
     description: 'Tabla de carga por altura de los 4 puntales DFAC disponibles en Querétaro (1.80–3.00, 2.20–4.00, B40 y B50), con datos de ficha técnica UNE-EN 1065, explicación del pandeo con la fórmula de Euler y ejemplos de cálculo para vivienda en Juriquilla y naves en El Marqués.',
