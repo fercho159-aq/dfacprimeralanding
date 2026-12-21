@@ -13,7 +13,7 @@ Publicada el 2026-12-08 en https://www.puntales.mx/blog/carga-admisible-puntales
 
 ---
 
-## ✅ Nota B7 — 2026-12-21 — Publicada (atrasada del 14 dic)
+## ✅ Nota B7 — 2026-12-14 — Publicada (subida el 21 dic con fecha del 14)
 
 URL: https://www.puntales.mx/blog/renta-vs-compra-puntales-queretaro-2027
 

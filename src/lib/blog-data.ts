@@ -131,7 +131,7 @@ export const blogPosts: BlogPost[] = [
     slug: 'renta-vs-compra-puntales-queretaro-2027',
     title: 'Renta vs. compra de puntales en Querétaro: ¿qué conviene en 2027?',
     description: 'Cómo decidir entre rentar o comprar puntales metálicos en Querétaro y El Bajío: fórmula del punto de equilibrio, escenarios de obra de 3, 6 y 12 meses, flotilla propia y los costos que casi nadie suma.',
-    date: '2026-12-21',
+    date: '2026-12-14',
     image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.07 PM.jpeg',
     imageAlt: 'Lote de puntales metálicos DFAC listos para entrega en renta o venta en bodega de Querétaro',
     metaTitle: 'Renta vs. compra de puntales en Querétaro 2027',
